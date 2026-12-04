@@ -1,8 +1,8 @@
 {
   "repository": "Warren E. Buffett Complete Communications Archive",
-  "compiled_date": "2026-12-03",
-  "total_documents": 252,
-  "total_words": 3203565,
+  "compiled_date": "2026-12-04",
+  "total_documents": 280,
+  "total_words": 3290267,
   "categories": [
     {
       "folder": "01-partnership-letters",
@@ -35,8 +35,8 @@
     {
       "folder": "05-interviews",
       "name": "Television, Broadcast & Print Interviews (1999–2026)",
-      "documents": 62,
-      "words": 821643,
+      "documents": 90,
+      "words": 908345,
       "span": "1999–2026"
     },
     {
@@ -1529,18 +1529,6 @@
       "size_bytes": 2900
     },
     {
-      "title": "Thanksgiving Letter to Shareholders (November 25, 2024)",
-      "author": "Warren E. Buffett",
-      "date": "2024-11-25",
-      "year": 2024,
-      "category": "thanksgiving-letter",
-      "source": "Berkshire Hathaway Inc.",
-      "source_url": "https://www.berkshirehathaway.com/news/nov2524.pdf",
-      "word_count": 1614,
-      "path": "03-special-letters-and-memos/2024-11-25-thanksgiving-letter-to-shareholders.md",
-      "size_bytes": 10046
-    },
-    {
       "title": "Statement Regarding Fraudulent Claims of Endorsements",
       "author": "Warren E. Buffett",
       "date": "2024-10-23",
@@ -1551,6 +1539,18 @@
       "word_count": 69,
       "path": "03-special-letters-and-memos/2024-statement-on-fraudulent-endorsements.md",
       "size_bytes": 788
+    },
+    {
+      "title": "Thanksgiving Letter to Shareholders (November 25, 2024)",
+      "author": "Warren E. Buffett",
+      "date": "2024-11-25",
+      "year": 2024,
+      "category": "thanksgiving-letter",
+      "source": "Berkshire Hathaway Inc.",
+      "source_url": "https://www.berkshirehathaway.com/news/nov2524.pdf",
+      "word_count": 1614,
+      "path": "03-special-letters-and-memos/2024-11-25-thanksgiving-letter-to-shareholders.md",
+      "size_bytes": 10046
     },
     {
       "title": "Berkshire Hathaway Release on CEO Succession to Greg Abel",
@@ -2065,6 +2065,30 @@
       "size_bytes": 53012
     },
     {
+      "title": "Fox Business Network Debut Interview with Liz Claman (Official Excerpts, October 18, 2007)",
+      "author": "Warren E. Buffett",
+      "date": "2007-10-18",
+      "year": 2007,
+      "category": "interview",
+      "source": "Fox Business Network (Official Transcript Excerpts via Wayback Machine)",
+      "source_url": "https://web.archive.org/web/2008/http://www.wallstreetfighter.com/2007/10/fox-interview-with-buffet.html",
+      "word_count": 1301,
+      "path": "05-interviews/2007-10-18-fox-business-liz-claman-debut-excerpts.md",
+      "size_bytes": 7849
+    },
+    {
+      "title": "Fox Business Interview with Senator Hillary Clinton and Warren Buffett by Liz Claman (December 11, 2007)",
+      "author": "Warren E. Buffett",
+      "date": "2007-12-11",
+      "year": 2007,
+      "category": "interview",
+      "source": "Fox Business Network (Transcribed from Broadcast Video)",
+      "source_url": "https://www.youtube.com/watch?v=kAz6-6thcWc",
+      "word_count": 1303,
+      "path": "05-interviews/2007-12-11-fox-business-hillary-clinton-liz-claman.md",
+      "size_bytes": 7837
+    },
+    {
       "title": "CNBC Squawk Box Three-Hour Interview with Becky Quick (March 3, 2008)",
       "author": "Warren E. Buffett",
       "date": "2008-03-03",
@@ -2113,6 +2137,18 @@
       "size_bytes": 111642
     },
     {
+      "title": "Fox Business Interview on Fannie Mae, Freddie Mac, and the Financial Crisis with Liz Claman, Cheryl Casone, and Neil Cavuto (September 8, 2008)",
+      "author": "Warren E. Buffett",
+      "date": "2008-09-08",
+      "year": 2008,
+      "category": "interview",
+      "source": "Fox Business Network (Transcribed from Broadcast Video)",
+      "source_url": "https://www.youtube.com/watch?v=c9Abdackcew",
+      "word_count": 2005,
+      "path": "05-interviews/2008-09-08-fox-business-fannie-mae-freddie-mac.md",
+      "size_bytes": 11755
+    },
+    {
       "title": "CNBC Squawk Box Interview on Goldman Sachs Investment & Financial Crisis (September 24, 2008)",
       "author": "Warren E. Buffett",
       "date": "2008-09-24",
@@ -2147,6 +2183,18 @@
       "word_count": 7476,
       "path": "05-interviews/2008-10-22-msnbc-chris-matthews-with-arnold-schwarzenegger.md",
       "size_bytes": 42480
+    },
+    {
+      "title": "Fox Business Interview and Excerpts on Warren Buffett's Business School Summit with Liz Claman (December 4, 2008)",
+      "author": "Warren E. Buffett",
+      "date": "2008-12-04",
+      "year": 2008,
+      "category": "interview",
+      "source": "Fox Business Network (Transcribed from Broadcast Video)",
+      "source_url": "https://www.youtube.com/watch?v=CiDSinvHW3s",
+      "word_count": 1520,
+      "path": "05-interviews/2008-12-04-fox-business-business-school-summit-liz-claman.md",
+      "size_bytes": 8826
     },
     {
       "title": "NBC Dateline Interview with Tom Brokaw (January 18, 2009)",
@@ -2197,6 +2245,18 @@
       "size_bytes": 30028
     },
     {
+      "title": "Fox Business Network Post-Annual Meeting Interview with Liz Claman, Charlie Munger, and Bill Gates (May 4, 2009)",
+      "author": "Warren E. Buffett",
+      "date": "2009-05-04",
+      "year": 2009,
+      "category": "interview",
+      "source": "Fox Business Network — Liz Claman (YouTube Broadcast Clip Transcript)",
+      "source_url": "https://www.youtube.com/watch?v=rZ9AooeFe9E",
+      "word_count": 1409,
+      "path": "05-interviews/2009-05-04-fox-business-liz-claman-post-meeting-byd-and-newspapers.md",
+      "size_bytes": 7919
+    },
+    {
       "title": "CNBC Interview with Becky Quick (June 24, 2009)",
       "author": "Warren E. Buffett",
       "date": "2009-06-24",
@@ -2207,6 +2267,18 @@
       "word_count": 2821,
       "path": "05-interviews/2009-06-24-cnbc-becky-quick.md",
       "size_bytes": 16256
+    },
+    {
+      "title": "Fox Business Interview with Liz Claman at Smith & Wollensky (June 25, 2009)",
+      "author": "Warren E. Buffett",
+      "date": "2009-06-25",
+      "year": 2009,
+      "category": "interview",
+      "source": "Fox Business Network (Transcribed from Broadcast Video)",
+      "source_url": "https://www.youtube.com/watch?v=Go2SvBj9tWs",
+      "word_count": 2332,
+      "path": "05-interviews/2009-06-25-fox-business-smith-and-wollensky-liz-claman.md",
+      "size_bytes": 13373
     },
     {
       "title": "CNBC Interview with Julia Boorstin at Sun Valley (July 9, 2009)",
@@ -2269,6 +2341,18 @@
       "size_bytes": 22271
     },
     {
+      "title": "Fox Business Interview with Liz Claman on the BNSF Acquisition (November 3, 2009)",
+      "author": "Warren E. Buffett",
+      "date": "2009-11-03",
+      "year": 2009,
+      "category": "interview",
+      "source": "Fox Business Network (Transcribed from Broadcast Video)",
+      "source_url": "https://www.youtube.com/watch?v=H2GYJnQ9X38",
+      "word_count": 949,
+      "path": "05-interviews/2009-11-03-fox-business-bnsf-acquisition.md",
+      "size_bytes": 5793
+    },
+    {
       "title": "CNBC Town Hall 'Keeping America Great' with Warren Buffett & Bill Gates (November 12, 2009)",
       "author": "Warren E. Buffett",
       "date": "2009-11-12",
@@ -2291,54 +2375,6 @@
       "word_count": 11848,
       "path": "05-interviews/2009-11-13-charlie-rose-interview.md",
       "size_bytes": 67724
-    },
-    {
-      "title": "CNBC Interview on the Kraft-Cadbury Deal (January 20, 2010)",
-      "author": "Warren E. Buffett",
-      "date": "2010-01-20",
-      "year": 2010,
-      "category": "interview",
-      "source": "CNBC / Redfield, Blonsky & Starinsky",
-      "source_url": "https://www.rbcpa.com/wp-content/uploads/2016/12/WEB_CNBC_Transcript_20100120.pdf",
-      "word_count": 10865,
-      "path": "05-interviews/2010-01-20-cnbc-kraft-cadbury-deal.md",
-      "size_bytes": 60806
-    },
-    {
-      "title": "CNBC Squawk Box Three-Hour Interview with Becky Quick (March 1, 2010)",
-      "author": "Warren E. Buffett",
-      "date": "2010-03-01",
-      "year": 2010,
-      "category": "interview",
-      "source": "CNBC / Redfield, Blonsky & Starinsky",
-      "source_url": "https://www.rbcpa.com/wp-content/uploads/2016/12/WEB_CNBC_Transcript_20100301.pdf",
-      "word_count": 30020,
-      "path": "05-interviews/2010-03-01-cnbc-squawk-box-becky-quick.md",
-      "size_bytes": 170674
-    },
-    {
-      "title": "CNBC Post-Meeting Interview on Goldman Sachs & U.S. Economic Rebound (May 3, 2010)",
-      "author": "Warren E. Buffett",
-      "date": "2010-05-03",
-      "year": 2010,
-      "category": "interview",
-      "source": "CNBC / Redfield, Blonsky & Starinsky",
-      "source_url": "https://www.rbcpa.com/wp-content/uploads/2016/12/WEB_CNBC_Transcript_20100503.pdf",
-      "word_count": 9663,
-      "path": "05-interviews/2010-05-03-cnbc-post-meeting-goldman-sachs.md",
-      "size_bytes": 54833
-    },
-    {
-      "title": "CNBC Squawk Box Interview with Becky Quick (September 23, 2010)",
-      "author": "Warren E. Buffett",
-      "date": "2010-09-23",
-      "year": 2010,
-      "category": "interview",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com/2010/09/23/cnbc-transcript-cnbc-exclusive-cnbcs-becky-quick-speaks-with-warren-buffett-chairman-ceo-of-berkshire-hathaway-today-on-squawk-box.html",
-      "word_count": 2585,
-      "path": "05-interviews/2010-09-23-cnbc-squawk-box-becky-quick.md",
-      "size_bytes": 15239
     },
     {
       "title": "Charlie Rose Interview with Warren Buffett on the American Economy (2010)",
@@ -2365,6 +2401,114 @@
       "size_bytes": 42320
     },
     {
+      "title": "CNBC Interview on the Kraft-Cadbury Deal (January 20, 2010)",
+      "author": "Warren E. Buffett",
+      "date": "2010-01-20",
+      "year": 2010,
+      "category": "interview",
+      "source": "CNBC / Redfield, Blonsky & Starinsky",
+      "source_url": "https://www.rbcpa.com/wp-content/uploads/2016/12/WEB_CNBC_Transcript_20100120.pdf",
+      "word_count": 10865,
+      "path": "05-interviews/2010-01-20-cnbc-kraft-cadbury-deal.md",
+      "size_bytes": 60806
+    },
+    {
+      "title": "Fox Business Network Interview with Liz Claman in Washington, D.C. on Too-Big-to-Fail Banks, the Class B Split, and BNSF (January 21, 2010)",
+      "author": "Warren E. Buffett",
+      "date": "2010-01-21",
+      "year": 2010,
+      "category": "interview",
+      "source": "Fox Business Network — Liz Claman (YouTube Broadcast Clips Transcript)",
+      "source_url": "https://www.youtube.com/watch?v=3t-XrsXSK6c",
+      "word_count": 2453,
+      "path": "05-interviews/2010-01-21-fox-business-liz-claman-washington-class-b-split-and-bnsf.md",
+      "size_bytes": 14064
+    },
+    {
+      "title": "Fox Business Network Interview with Liz Claman at Smith & Wollensky Charity Lunch on Investment Style and Glide Foundation (February 22, 2010)",
+      "author": "Warren E. Buffett",
+      "date": "2010-02-22",
+      "year": 2010,
+      "category": "interview",
+      "source": "Fox Business Network — Liz Claman (YouTube Broadcast Clip Transcript)",
+      "source_url": "https://www.youtube.com/watch?v=9e16cNBN8Xc",
+      "word_count": 1411,
+      "path": "05-interviews/2010-02-22-fox-business-investment-style.md",
+      "size_bytes": 8412
+    },
+    {
+      "title": "CNBC Squawk Box Three-Hour Interview with Becky Quick (March 1, 2010)",
+      "author": "Warren E. Buffett",
+      "date": "2010-03-01",
+      "year": 2010,
+      "category": "interview",
+      "source": "CNBC / Redfield, Blonsky & Starinsky",
+      "source_url": "https://www.rbcpa.com/wp-content/uploads/2016/12/WEB_CNBC_Transcript_20100301.pdf",
+      "word_count": 30020,
+      "path": "05-interviews/2010-03-01-cnbc-squawk-box-becky-quick.md",
+      "size_bytes": 170674
+    },
+    {
+      "title": "Fox Business Network Annual Meeting Interview with Liz Claman (May 1, 2010)",
+      "author": "Warren E. Buffett",
+      "date": "2010-05-01",
+      "year": 2010,
+      "category": "interview",
+      "source": "Fox Business Network (Transcribed from Broadcast Video)",
+      "source_url": "https://www.youtube.com/watch?v=8a1jEQ9cq94",
+      "word_count": 3367,
+      "path": "05-interviews/2010-05-01-fox-business-annual-meeting-interview.md",
+      "size_bytes": 19285
+    },
+    {
+      "title": "CNBC Post-Meeting Interview on Goldman Sachs & U.S. Economic Rebound (May 3, 2010)",
+      "author": "Warren E. Buffett",
+      "date": "2010-05-03",
+      "year": 2010,
+      "category": "interview",
+      "source": "CNBC / Redfield, Blonsky & Starinsky",
+      "source_url": "https://www.rbcpa.com/wp-content/uploads/2016/12/WEB_CNBC_Transcript_20100503.pdf",
+      "word_count": 9663,
+      "path": "05-interviews/2010-05-03-cnbc-post-meeting-goldman-sachs.md",
+      "size_bytes": 54833
+    },
+    {
+      "title": "Fox Business Network Post-Annual Meeting Interview with Liz Claman, Charlie Munger, and Bill Gates (May 3, 2010)",
+      "author": "Warren E. Buffett",
+      "date": "2010-05-03",
+      "year": 2010,
+      "category": "interview",
+      "source": "Fox Business Network — Liz Claman (YouTube Broadcast Clips Transcript)",
+      "source_url": "https://www.youtube.com/watch?v=Cce7KamVbMw",
+      "word_count": 2287,
+      "path": "05-interviews/2010-05-03-fox-business-liz-claman-post-meeting-regulation-and-byd.md",
+      "size_bytes": 13321
+    },
+    {
+      "title": "Fox Business Network Interview with Liz Claman Ahead of FCIC Testimony on Moody's (June 2, 2010)",
+      "author": "Warren E. Buffett",
+      "date": "2010-06-02",
+      "year": 2010,
+      "category": "interview",
+      "source": "Fox Business Network — Liz Claman (YouTube Broadcast Clip Transcript)",
+      "source_url": "https://www.youtube.com/watch?v=FaP_yyU6Xf8",
+      "word_count": 1283,
+      "path": "05-interviews/2010-06-02-fox-business-liz-claman-fcic-moodys.md",
+      "size_bytes": 7381
+    },
+    {
+      "title": "CNBC Squawk Box Interview with Becky Quick (September 23, 2010)",
+      "author": "Warren E. Buffett",
+      "date": "2010-09-23",
+      "year": 2010,
+      "category": "interview",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com/2010/09/23/cnbc-transcript-cnbc-exclusive-cnbcs-becky-quick-speaks-with-warren-buffett-chairman-ceo-of-berkshire-hathaway-today-on-squawk-box.html",
+      "word_count": 2585,
+      "path": "05-interviews/2010-09-23-cnbc-squawk-box-becky-quick.md",
+      "size_bytes": 15239
+    },
+    {
       "title": "CNBC Squawk Box Interview with Becky Quick (March 2, 2011)",
       "author": "Warren E. Buffett",
       "date": "2011-03-02",
@@ -2375,6 +2519,30 @@
       "word_count": 15241,
       "path": "05-interviews/2011-03-02-cnbc-squawk-box-becky-quick.md",
       "size_bytes": 87574
+    },
+    {
+      "title": "Fox Business Network Pre-Annual Meeting Interview with Liz Claman on David Sokol, Inflation, and Wall Street (April 28, 2011)",
+      "author": "Warren E. Buffett",
+      "date": "2011-04-28",
+      "year": 2011,
+      "category": "interview",
+      "source": "Fox Business Network — Liz Claman (YouTube Broadcast Clip Transcript)",
+      "source_url": "https://www.youtube.com/watch?v=CvuM5aKnS1Q",
+      "word_count": 1286,
+      "path": "05-interviews/2011-04-28-fox-business-liz-claman-pre-meeting-sokol-and-inflation.md",
+      "size_bytes": 7412
+    },
+    {
+      "title": "Fox Business Network Post-Annual Meeting Interview with Liz Claman, Charlie Munger, Bill Gates, and Susan Decker (May 2, 2011)",
+      "author": "Warren E. Buffett",
+      "date": "2011-05-02",
+      "year": 2011,
+      "category": "interview",
+      "source": "Fox Business Network — Liz Claman (YouTube 5-Part Broadcast Recording Transcript)",
+      "source_url": "https://www.youtube.com/watch?v=5vN0jeL_qKg",
+      "word_count": 6325,
+      "path": "05-interviews/2011-05-02-fox-business-liz-claman-post-meeting-buffett-munger-gates-decker.md",
+      "size_bytes": 34646
     },
     {
       "title": "CNBC Interview at Sun Valley (July 7, 2011)",
@@ -2399,6 +2567,18 @@
       "word_count": 11108,
       "path": "05-interviews/2011-08-15-charlie-rose-interview-taxes.md",
       "size_bytes": 62441
+    },
+    {
+      "title": "Fox Business Network Interview with Liz Claman on the Buffett Rule and Equities (Official Excerpts, September 30, 2011)",
+      "author": "Warren E. Buffett",
+      "date": "2011-09-30",
+      "year": 2011,
+      "category": "interview",
+      "source": "Fox Business Network (Official Transcript Excerpts via Value Investing World)",
+      "source_url": "https://www.valueinvestingworld.com/2011/09/warren-buffett-on-fox-business.html",
+      "word_count": 706,
+      "path": "05-interviews/2011-09-30-fox-business-liz-claman-buffett-rule-excerpts.md",
+      "size_bytes": 4294
     },
     {
       "title": "CNBC Squawk Box Three-Hour Interview with Becky Quick (November 14, 2011)",
@@ -2435,6 +2615,18 @@
       "word_count": 27597,
       "path": "05-interviews/2012-05-07-cnbc-squawk-box-becky-quick.md",
       "size_bytes": 149245
+    },
+    {
+      "title": "Fox Business Network Post-Annual Meeting Interview with Liz Claman, Bill Gates, and Charlie Munger (May 7, 2012)",
+      "author": "Warren E. Buffett",
+      "date": "2012-05-07",
+      "year": 2012,
+      "category": "interview",
+      "source": "Fox Business Network — Liz Claman (YouTube 3-Part Broadcast Recording Transcript)",
+      "source_url": "https://www.youtube.com/watch?v=up-t11f1bC0",
+      "word_count": 3202,
+      "path": "05-interviews/2012-05-07-fox-business-liz-claman-post-meeting-buffett-munger-gates.md",
+      "size_bytes": 17700
     },
     {
       "title": "CNBC Squawk Box Interview with Becky Quick (October 24, 2012)",
@@ -2485,6 +2677,18 @@
       "size_bytes": 146881
     },
     {
+      "title": "Fox Business Network Post-Annual Meeting Live Interview with Liz Claman, Bill Gates, Charlie Munger, and Meryl Witmer (May 6, 2013)",
+      "author": "Warren E. Buffett",
+      "date": "2013-05-06",
+      "year": 2013,
+      "category": "interview",
+      "source": "Fox Business Network — Varney & Company / Liz Claman (Internet Archive TV News Closed Captions)",
+      "source_url": "https://archive.org/details/FBC_20130506_132000_Varney__Company",
+      "word_count": 8311,
+      "path": "05-interviews/2013-05-06-fox-business-liz-claman-post-meeting-full-hour.md",
+      "size_bytes": 46385
+    },
+    {
       "title": "CNBC Squawk Box Three-Hour 'Ask Warren' Interview (March 3, 2014)",
       "author": "Warren E. Buffett",
       "date": "2014-03-03",
@@ -2509,6 +2713,18 @@
       "size_bytes": 97547
     },
     {
+      "title": "Fox Business Network Post-Annual Meeting Live Interview with Liz Claman, Bill Gates, and Charlie Munger (May 5, 2014)",
+      "author": "Warren E. Buffett",
+      "date": "2014-05-05",
+      "year": 2014,
+      "category": "interview",
+      "source": "Fox Business Network — Liz Claman (YouTube Broadcast Recording Transcript)",
+      "source_url": "https://www.youtube.com/watch?v=v5htk7EJIR8",
+      "word_count": 10454,
+      "path": "05-interviews/2014-05-05-fox-business-liz-claman-post-meeting-full-hour.md",
+      "size_bytes": 55164
+    },
+    {
       "title": "CNBC Interview with Warren Buffett (October 5, 2014)",
       "author": "Warren E. Buffett",
       "date": "2014-10-05",
@@ -2519,6 +2735,18 @@
       "word_count": 1292,
       "path": "05-interviews/2014-10-05-cnbc-interview.md",
       "size_bytes": 8356
+    },
+    {
+      "title": "Fox Business Network Exclusive: 'It's Warren's Way — 50 Years of Berkshire' with Liz Claman (February 4, 2015)",
+      "author": "Warren E. Buffett",
+      "date": "2015-02-04",
+      "year": 2015,
+      "category": "interview",
+      "source": "Fox Business Network — Countdown to the Closing Bell With Liz Claman (Internet Archive TV News Closed Captions)",
+      "source_url": "https://archive.org/details/FBC_20150204_200000_Countdown_to_the_Closing_Bell_With_Liz_Claman",
+      "word_count": 4866,
+      "path": "05-interviews/2015-02-04-fox-business-liz-claman-50-years-of-berkshire-full-hour.md",
+      "size_bytes": 27383
     },
     {
       "title": "CNBC Squawk Box Interview Excerpts — 50 Years of Berkshire (March 2, 2015)",
@@ -2545,6 +2773,18 @@
       "size_bytes": 22182
     },
     {
+      "title": "Fox Business Network Special 'Warren Buffett's America' and Post-Annual Meeting Interviews with Liz Claman (May 4, 2015)",
+      "author": "Warren E. Buffett",
+      "date": "2015-05-04",
+      "year": 2015,
+      "category": "interview",
+      "source": "Fox Business Network — Liz Claman (YouTube Broadcast Recording Transcripts)",
+      "source_url": "https://www.youtube.com/watch?v=v5htk7EJIR8",
+      "word_count": 8805,
+      "path": "05-interviews/2015-05-04-fox-business-liz-claman-warren-buffetts-america-and-post-meeting.md",
+      "size_bytes": 47618
+    },
+    {
       "title": "CNBC Squawk Box Interview on Precision Castparts Acquisition (August 10, 2015)",
       "author": "Warren E. Buffett",
       "date": "2015-08-10",
@@ -2555,6 +2795,18 @@
       "word_count": 5009,
       "path": "05-interviews/2015-08-10-cnbc-squawk-box-precision-castparts.md",
       "size_bytes": 27085
+    },
+    {
+      "title": "Fox Business Countdown to the Closing Bell Interview with Liz Claman on Precision Castparts (August 10, 2015)",
+      "author": "Warren E. Buffett",
+      "date": "2015-08-10",
+      "year": 2015,
+      "category": "interview",
+      "source": "Fox Business Network / Internet Archive TV News Archive",
+      "source_url": "https://archive.org/details/FBC_20150810_190000_Countdown_to_the_Closing_Bell_With_Liz_Claman",
+      "word_count": 1701,
+      "path": "05-interviews/2015-08-10-fox-business-precision-castparts-liz-claman.md",
+      "size_bytes": 9904
     },
     {
       "title": "CNBC Squawk Alley Interview with Becky Quick (September 8, 2015)",
@@ -2569,6 +2821,18 @@
       "size_bytes": 21486
     },
     {
+      "title": "Fox Business Countdown to the Closing Bell Interview with Liz Claman (September 8, 2015)",
+      "author": "Warren E. Buffett",
+      "date": "2015-09-08",
+      "year": 2015,
+      "category": "interview",
+      "source": "Fox Business Network (Internet Archive TV News Archive & Fox Business YouTube)",
+      "source_url": "https://archive.org/details/FBC_20150908_190000_Countdown_to_the_Closing_Bell_With_Liz_Claman",
+      "word_count": 2020,
+      "path": "05-interviews/2015-09-08-fox-business-countdown-liz-claman.md",
+      "size_bytes": 12042
+    },
+    {
       "title": "CNBC Squawk Box Three-Hour Interview with Becky Quick (February 29, 2016)",
       "author": "Warren E. Buffett",
       "date": "2016-02-29",
@@ -2579,6 +2843,18 @@
       "word_count": 29194,
       "path": "05-interviews/2016-02-29-cnbc-squawk-box-becky-quick.md",
       "size_bytes": 173389
+    },
+    {
+      "title": "Fox Business Countdown to the Closing Bell Interview with Warren Buffett, Bill Gates & Charlie Munger (May 2, 2016)",
+      "author": "Warren E. Buffett",
+      "date": "2016-05-02",
+      "year": 2016,
+      "category": "interview",
+      "source": "Fox Business Network / Internet Archive TV News Archive",
+      "source_url": "https://archive.org/details/FBC_20160502_190000_Countdown_to_the_Closing_Bell_With_Liz_Claman",
+      "word_count": 5270,
+      "path": "05-interviews/2016-05-02-fox-business-countdown-liz-claman.md",
+      "size_bytes": 30375
     },
     {
       "title": "CNBC Squawk Box Three-Hour Interview with Becky Quick (February 27, 2017)",
@@ -2603,6 +2879,30 @@
       "word_count": 24501,
       "path": "05-interviews/2017-05-08-cnbc-squawk-box-becky-quick.md",
       "size_bytes": 136736
+    },
+    {
+      "title": "Fox Business Countdown to the Closing Bell Interview with Liz Claman, Charlie Munger, and Bill Gates (May 8, 2017)",
+      "author": "Warren E. Buffett",
+      "date": "2017-05-08",
+      "year": 2017,
+      "category": "interview",
+      "source": "Fox Business Network / Internet Archive TV News Archive",
+      "source_url": "https://archive.org/details/FBC_20170508_190000_Countdown_to_the_Closing_Bell_With_Liz_Claman",
+      "word_count": 3163,
+      "path": "05-interviews/2017-05-08-fox-business-countdown-liz-claman.md",
+      "size_bytes": 18279
+    },
+    {
+      "title": "Fox Business Network 87th Birthday Exclusive Interview with Liz Claman at Smith & Wollensky (August 30, 2017)",
+      "author": "Warren E. Buffett",
+      "date": "2017-08-30",
+      "year": 2017,
+      "category": "interview",
+      "source": "Fox Business Network — Countdown to the Closing Bell With Liz Claman (YouTube Official Clips Transcript)",
+      "source_url": "https://www.youtube.com/watch?v=2HKZZ-Nu2Lc",
+      "word_count": 2074,
+      "path": "05-interviews/2017-08-30-fox-business-birthday-interview-liz-claman.md",
+      "size_bytes": 11781
     },
     {
       "title": "CNBC Squawk Box Interview with Becky Quick (October 3, 2017)",
@@ -2653,6 +2953,30 @@
       "size_bytes": 155842
     },
     {
+      "title": "Fox Business Countdown to the Closing Bell Interview with Liz Claman, Charlie Munger, and Susie Buffett (May 7, 2018)",
+      "author": "Warren E. Buffett",
+      "date": "2018-05-07",
+      "year": 2018,
+      "category": "interview",
+      "source": "Fox Business Network / Internet Archive TV News Archive",
+      "source_url": "https://archive.org/details/FBC_20180507_190000_Countdown_to_the_Closing_Bell_With_Liz_Claman",
+      "word_count": 3086,
+      "path": "05-interviews/2018-05-07-fox-business-countdown-liz-claman.md",
+      "size_bytes": 17775
+    },
+    {
+      "title": "Fox Business Countdown to the Closing Bell 88th Birthday Interview with Liz Claman (August 30, 2018)",
+      "author": "Warren E. Buffett",
+      "date": "2018-08-30",
+      "year": 2018,
+      "category": "interview",
+      "source": "Fox Business Network / Internet Archive TV News Archive",
+      "source_url": "https://archive.org/details/FBC_20180830_190000_Countdown_to_the_Closing_Bell_With_Liz_Claman",
+      "word_count": 2434,
+      "path": "05-interviews/2018-08-30-fox-business-birthday-interview-liz-claman.md",
+      "size_bytes": 14224
+    },
+    {
       "title": "CNBC Squawk Box Three-Hour Interview with Becky Quick (February 25, 2019)",
       "author": "Warren E. Buffett",
       "date": "2019-02-25",
@@ -2675,6 +2999,18 @@
       "word_count": 25193,
       "path": "05-interviews/2019-05-06-cnbc-squawk-box-with-gates-and-munger.md",
       "size_bytes": 139432
+    },
+    {
+      "title": "Fox Business Countdown to the Closing Bell Interview with Liz Claman (May 6, 2019)",
+      "author": "Warren E. Buffett",
+      "date": "2019-05-06",
+      "year": 2019,
+      "category": "interview",
+      "source": "Fox Business Network / Internet Archive TV News Archive",
+      "source_url": "https://archive.org/details/FBC_20190506_190000_Countdown_to_the_Closing_Bell_With_Liz_Claman",
+      "word_count": 1379,
+      "path": "05-interviews/2019-05-06-fox-business-countdown-liz-claman.md",
+      "size_bytes": 8228
     },
     {
       "title": "CNBC Squawk Box Three-Hour Interview with Becky Quick (February 24, 2020)",
@@ -2701,18 +3037,6 @@
       "size_bytes": 23945
     },
     {
-      "title": "CNBC Special Interview with Warren Buffett (2021)",
-      "author": "Warren E. Buffett",
-      "date": "2021-06-29",
-      "year": 2021,
-      "category": "interview",
-      "source": "CNBC / Thinkers Archive",
-      "source_url": "https://thinkersarchive.com/warren-buffett/markets-in-crisis-cnbc-2021/",
-      "word_count": 26623,
-      "path": "05-interviews/2021-06-29-cnbc-special-interview-markets-in-crisis.md",
-      "size_bytes": 144494
-    },
-    {
       "title": "CNBC Special Interview with Warren Buffett on Success & Happiness (2021)",
       "author": "Warren E. Buffett",
       "date": "2021",
@@ -2723,6 +3047,18 @@
       "word_count": 9390,
       "path": "05-interviews/2021-cnbc-interview-success-and-happiness.md",
       "size_bytes": 50502
+    },
+    {
+      "title": "CNBC Special Interview with Warren Buffett (2021)",
+      "author": "Warren E. Buffett",
+      "date": "2021-06-29",
+      "year": 2021,
+      "category": "interview",
+      "source": "CNBC / Thinkers Archive",
+      "source_url": "https://thinkersarchive.com/warren-buffett/markets-in-crisis-cnbc-2021/",
+      "word_count": 26623,
+      "path": "05-interviews/2021-06-29-cnbc-special-interview-markets-in-crisis.md",
+      "size_bytes": 144494
     },
     {
       "title": "Warren Buffett in Conversation with Charlie Rose (April 2022)",
@@ -2965,18 +3301,6 @@
       "size_bytes": 5461
     },
     {
-      "title": "Congressional Testimony on the Salomon Brothers Treasury Auction Scandal (September 4, 1991)",
-      "author": "Warren E. Buffett",
-      "date": "1991-09-04",
-      "year": 1991,
-      "category": "testimony",
-      "source": "U.S. House Subcommittee on Telecommunications and Finance / Thinkers Archive",
-      "source_url": "https://thinkersarchive.com/warren-buffett/market-integrity-congress-testimony-1991/",
-      "word_count": 15114,
-      "path": "07-speeches-and-testimony/1991-09-04-salomon-brothers-congressional-testimony.md",
-      "size_bytes": 87220
-    },
-    {
       "title": "Three Lectures at the University of Notre Dame (1991)",
       "author": "Warren E. Buffett",
       "date": "1991",
@@ -2987,6 +3311,18 @@
       "word_count": 28668,
       "path": "07-speeches-and-testimony/1991-university-of-notre-dame-lectures.md",
       "size_bytes": 160886
+    },
+    {
+      "title": "Congressional Testimony on the Salomon Brothers Treasury Auction Scandal (September 4, 1991)",
+      "author": "Warren E. Buffett",
+      "date": "1991-09-04",
+      "year": 1991,
+      "category": "testimony",
+      "source": "U.S. House Subcommittee on Telecommunications and Finance / Thinkers Archive",
+      "source_url": "https://thinkersarchive.com/warren-buffett/market-integrity-congress-testimony-1991/",
+      "word_count": 15114,
+      "path": "07-speeches-and-testimony/1991-09-04-salomon-brothers-congressional-testimony.md",
+      "size_bytes": 87220
     },
     {
       "title": "Lecture & Q&A at the University of Florida School of Business (October 15, 1998)",
@@ -3109,6 +3445,18 @@
       "size_bytes": 35407
     },
     {
+      "title": "Conversation at the Economic Club of Washington, D.C. with David Rubenstein (2009)",
+      "author": "Warren E. Buffett",
+      "date": "2009",
+      "year": 2009,
+      "category": "speech",
+      "source": "Economic Club of Washington, D.C. / Thinkers Archive",
+      "source_url": "https://thinkersarchive.com/warren-buffett/value-investing-economic-club-washington-2009/",
+      "word_count": 8482,
+      "path": "07-speeches-and-testimony/2009-economic-club-of-washington-dc.md",
+      "size_bytes": 45250
+    },
+    {
       "title": "Q&A with Emory University Goizueta Business School Students (February 26, 2009)",
       "author": "Warren E. Buffett",
       "date": "2009-02-26",
@@ -3133,16 +3481,16 @@
       "size_bytes": 15935
     },
     {
-      "title": "Conversation at the Economic Club of Washington, D.C. with David Rubenstein (2009)",
+      "title": "Q&A with Rice University Students in Omaha (2010)",
       "author": "Warren E. Buffett",
-      "date": "2009",
-      "year": 2009,
+      "date": "2010",
+      "year": 2010,
       "category": "speech",
-      "source": "Economic Club of Washington, D.C. / Thinkers Archive",
-      "source_url": "https://thinkersarchive.com/warren-buffett/value-investing-economic-club-washington-2009/",
-      "word_count": 8482,
-      "path": "07-speeches-and-testimony/2009-economic-club-of-washington-dc.md",
-      "size_bytes": 45250
+      "source": "Rice University / Redfield, Blonsky & Starinsky",
+      "source_url": "https://www.rbcpa.com/warren-e-buffett/qa-with-warren-buffett-the-following-were-taken-from-various-postings-by-rice-student-john-s-reuwer-2010/",
+      "word_count": 2196,
+      "path": "07-speeches-and-testimony/2010-rice-university-students-qa.md",
+      "size_bytes": 13075
     },
     {
       "title": "Q&A with Richard Ivey School of Business Students in Omaha (February 26, 2010)",
@@ -3167,18 +3515,6 @@
       "word_count": 20742,
       "path": "07-speeches-and-testimony/2010-05-26-financial-crisis-inquiry-commission-interview.md",
       "size_bytes": 122484
-    },
-    {
-      "title": "Q&A with Rice University Students in Omaha (2010)",
-      "author": "Warren E. Buffett",
-      "date": "2010",
-      "year": 2010,
-      "category": "speech",
-      "source": "Rice University / Redfield, Blonsky & Starinsky",
-      "source_url": "https://www.rbcpa.com/warren-e-buffett/qa-with-warren-buffett-the-following-were-taken-from-various-postings-by-rice-student-john-s-reuwer-2010/",
-      "word_count": 2196,
-      "path": "07-speeches-and-testimony/2010-rice-university-students-qa.md",
-      "size_bytes": 13075
     },
     {
       "title": "Q&A with University of Maryland Robert H. Smith School of Business Students (November 15, 2013)",
